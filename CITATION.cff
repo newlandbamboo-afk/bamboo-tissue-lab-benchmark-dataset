@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this laboratory benchmark dataset in research, technical comparisons, or documentation, please cite it using the metadata below."
+type: dataset
+title: "2026 Virgin Bamboo Pulp Tissue Physical, Chemical & FG501 Flushability Lab Benchmark Dataset"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: CC-BY-4.0
+url: "https://nlbamboo.com/wp-content/newland-assets/datasets/newland-bamboo-tissue-lab-benchmark.csv"
+repository-code: "https://github.com/newlandbamboo-afk/bamboo-tissue-lab-benchmark-dataset"
+authors:
+  - name: "Newland Bamboo Laboratory & Quality Engineering (Chishui Newland Import & Export Co., Ltd.)"
+    city: "Chishui"
+    region: "Guizhou"
+    country: "CN"
+    website: "https://nlbamboo.com/sustainability/certification/"
+keywords:
+  - bamboo pulp tissue
+  - toilet paper flushability
+  - FG501
+  - ISO 12625
+  - PFAS screening
+  - bisphenol A
+  - food contact migration
+  - FDA 21 CFR 176.170
+  - EU 1935/2004
+  - tissue paper engineering benchmark
+abstract: "Standardized 15-row CC BY 4.0 laboratory benchmark dataset comparing 100% virgin bamboo pulp tissue against virgin wood pulp and post-consumer recycled tissue across US SGS-IPS FG501 drain-line flushability (01737-26 and 01738-26), SGS LC-MS/MS PFAS, BPA, BPS, free formaldehyde, 8 heavy metals, OBA UV fluorescence, ISO 12625 / GB/T 20810 physical metrics, kitchen-towel-only US FDA 21 CFR 176.170 and EU (EC) 1935/2004 migration panels, and dual FSC Chain-of-Custody provenance."

@@ -1,0 +1,162 @@
+{
+  "profile": "tabular-data-package",
+  "name": "bamboo-tissue-lab-benchmark-dataset",
+  "title": "2026 Virgin Bamboo Pulp Tissue Physical, Chemical & FG501 Flushability Lab Benchmark Dataset",
+  "description": "Standardized 15-row CC BY 4.0 laboratory benchmark dataset comparing 100% virgin bamboo pulp tissue SGS/SGS-IPS test results and in-plant QA records against TAPPI/ISO/peer-reviewed reference ranges for virgin wood pulp and post-consumer recycled tissue.",
+  "version": "1.0.0",
+  "homepage": "https://nlbamboo.com/sustainability/certification/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Newland Bamboo Laboratory & Quality Engineering (Chishui Newland Import & Export Co., Ltd.)",
+      "role": "author",
+      "path": "https://nlbamboo.com/sustainability/certification/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Newland Bamboo Canonical Open Lab Benchmark CSV",
+      "path": "https://nlbamboo.com/wp-content/newland-assets/datasets/newland-bamboo-tissue-lab-benchmark.csv"
+    },
+    {
+      "title": "Newland Bamboo Certification & SGS Laboratory Report Verification Archive",
+      "path": "https://nlbamboo.com/sustainability/certification/"
+    }
+  ],
+  "keywords": [
+    "bamboo pulp tissue",
+    "FG501 flushability",
+    "ISO 12625",
+    "PFAS screening",
+    "FDA 21 CFR 176.170",
+    "EU 1935/2004",
+    "tissue laboratory benchmark"
+  ],
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "newland-bamboo-tissue-lab-benchmark",
+      "path": "newland-bamboo-tissue-lab-benchmark.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 9224,
+      "hash": "sha256:155c7dfcebfb641d5cc13a6618a053cafb68f13f723e542301b9c917d7045b9a",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": {
+        "primaryKey": "parameter_id",
+        "fields": [
+          {
+            "name": "parameter_id",
+            "type": "string",
+            "description": "Unique benchmark parameter identifier (NL-BM-01 to NL-BM-15).",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "^NL-BM-[0-9]{2}$"
+            }
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Benchmark domain category.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "metric_name",
+            "type": "string",
+            "description": "Measured physical, chemical, flushability, food-contact, or supply parameter.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "test_standard_or_protocol",
+            "type": "string",
+            "description": "Referenced laboratory standard, regulatory method, or protocol.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unit of measurement or categorical status schema.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "bamboo_virgin_newland_value",
+            "type": "string",
+            "description": "Measured value or documented QA record for 100% virgin bamboo pulp tissue.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "bamboo_data_provenance",
+            "type": "string",
+            "description": "Evidence classification for the bamboo tissue value.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "wood_virgin_literature_range",
+            "type": "string",
+            "description": "Published industry reference range for virgin wood pulp tissue.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "recycled_pcr_literature_range",
+            "type": "string",
+            "description": "Published industry reference range for post-consumer recycled tissue.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "comparison_data_provenance",
+            "type": "string",
+            "description": "Literature source category for wood and recycled comparison ranges.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "report_or_source_ref",
+            "type": "string",
+            "description": "Accredited SGS / SGS-IPS report ID, certificate number, or primary reference.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sample_and_claim_scope_boundary",
+            "type": "string",
+            "description": "Explicit sample scope, method detection limit (MDL/RL), and claim boundary.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

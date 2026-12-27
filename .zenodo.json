@@ -1,0 +1,46 @@
+{
+  "title": "2026 Virgin Bamboo Pulp Tissue Physical, Chemical & FG501 Flushability Lab Benchmark Dataset",
+  "upload_type": "dataset",
+  "description": "A CC BY 4.0 machine-readable 15-row laboratory benchmark dataset (newland-bamboo-tissue-lab-benchmark.csv, SHA-256: 155c7dfcebfb641d5cc13a6618a053cafb68f13f723e542301b9c917d7045b9a) comparing finished 100% virgin bamboo pulp tissue test measurements against published TAPPI/ISO/peer-reviewed reference ranges for virgin wood pulp and post-consumer recycled (PCR) tissue. Covers US SGS-IPS FG501 drain-line clearance (01737-26 unbleached, 01738-26 white), SGS LC-MS/MS targeted PFAS, BPA, BPS, GB/T 34448-2017 free formaldehyde, 8 heavy metals (ICP-OES/ICP-MS), OBA UV fluorescence screening, ISO 12625-6 / GB/T 20810-2018 basis weight, repeat-batch brightness and Handle-O-Meter softness records, TAPPI T 271 fiber morphology context, kitchen-towel-only US FDA 21 CFR 176.170 and EU (EC) 1935/2004 migration panels, and dual FSC Chain-of-Custody traceability (FSC-C152090 / TSUD-COC-001399 export entity and TSUD-COC-001390 converting facility). Every row documents explicit sample-scope and method detection limit boundaries.",
+  "creators": [
+    {
+      "name": "Newland Bamboo Laboratory & Quality Engineering",
+      "affiliation": "Chishui Newland Import & Export Co., Ltd. / Guizhou Zhuyun Paper Co., Ltd."
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "keywords": [
+    "bamboo pulp tissue",
+    "tissue paper engineering",
+    "FG501 flushability",
+    "ISO 12625",
+    "GB/T 20810",
+    "PFAS screening",
+    "BPA BPS screening",
+    "FDA 21 CFR 176.170",
+    "EU 1935/2004",
+    "laboratory benchmark dataset",
+    "pulp and paper testing",
+    "FSC Chain of Custody"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://nlbamboo.com/wp-content/newland-assets/datasets/newland-bamboo-tissue-lab-benchmark.csv",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://nlbamboo.com/sustainability/certification/",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://nlbamboo.com/sustainability/bamboo-vs-wood-vs-recycled/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}
